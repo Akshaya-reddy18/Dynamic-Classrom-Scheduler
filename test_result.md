@@ -101,3 +101,149 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Test the Dynamic Classroom Scheduler application thoroughly. The app should allow users to: 1. Add Rooms, 2. Add Instructors, 3. Add Student Groups, 4. Add Courses, 5. Generate Timetable, 6. View Timetable, 7. Regenerate, 8. Export CSV"
+
+frontend:
+  - task: "Add Rooms functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/forms/RoomForm.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test adding multiple rooms with different capacities and types (lecture/lab)"
+
+  - task: "Add Instructors functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/forms/InstructorForm.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test adding instructors with different availability patterns"
+
+  - task: "Add Student Groups functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/forms/StudentGroupForm.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test adding student groups"
+
+  - task: "Add Courses functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/forms/CourseForm.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test adding courses with different instructors, hours per week, and room preferences"
+
+  - task: "Generate Timetable functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ClassroomScheduler.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test Generate Timetable button and verify schedule appears"
+
+  - task: "View Timetable functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/TimetableGrid.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to verify weekly timetable grid displays with color-coded days"
+
+  - task: "Regenerate functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ClassroomScheduler.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test Regenerate button to create new schedule"
+
+  - task: "Export CSV functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ClassroomScheduler.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to test Export CSV button to download schedule"
+
+  - task: "Stats cards update correctly"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ClassroomScheduler.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to verify stats cards (Rooms, Instructors, Courses, Conflicts) update correctly"
+
+  - task: "Toast notifications functionality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/ClassroomScheduler.jsx"
+    stuck_count: 0
+    priority: "low"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+          agent: "testing"
+          comment: "Initial testing required - need to verify toast notifications appear for actions"
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+
+test_plan:
+  current_focus:
+    - "Add Rooms functionality"
+    - "Add Instructors functionality"
+    - "Add Student Groups functionality"
+    - "Add Courses functionality"
+    - "Generate Timetable functionality"
+    - "View Timetable functionality"
+    - "Regenerate functionality"
+    - "Export CSV functionality"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+    - agent: "testing"
+      message: "Starting comprehensive testing of Dynamic Classroom Scheduler application. Will test all functionality including adding rooms, instructors, student groups, courses, generating timetable, viewing timetable, regenerate, and export CSV features."
